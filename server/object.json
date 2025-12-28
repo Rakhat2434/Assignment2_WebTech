@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Smartphone",
+      "price": 1500,
+      "description": "A high-end smartphone with excellent features.",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "laptop",
+      "price": 1200,
+        "description": "A powerful laptop suitable for all your computing needs.",
+      "inStock": true
+    }
+  ]
+}
