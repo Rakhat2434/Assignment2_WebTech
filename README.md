@@ -122,7 +122,7 @@
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/yourusername/tech-weather-store.git
+git clone https://github.com/Rakhat2434/Assignment2_WebTech.git
 cd tech-weather-store
 ```
 
@@ -473,4 +473,5 @@ Server health check endpoint.
 ## 👨‍💻 Author
 
 **Dosmagambetov Rakhat**
+
 
